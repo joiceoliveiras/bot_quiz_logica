@@ -1,0 +1,15 @@
+[
+ {
+    "enunciado": "Qual é o resultado de 5 % 2 em python?",
+    "alternativas": ["A) 2", "B) 1", "C) 0", "D) 5"],
+    "resposta": "B",
+    "explicacao": "O operador % retorna o resto da divisão. 5 dividido por 2 dá resto 1"
+ },
+ {
+    "enunciado": "Se um número é divisível por 6, ele também é divisível por:",
+    "alternativas": ["A) 2", "B) 3", "C) 2 e 3", "D) 4"],
+    "resposta": "C",
+    "explicacao": "Para ser divisível por 6, precisa ser divisível por 2 e por 3."
+ }
+
+]
